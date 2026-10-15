@@ -1,0 +1,1 @@
+{"name":"ocung-fe","private":true,"type":"module","scripts":{"build":"node --check dist/app.js && node --check dist/domain.js","test":"node --test tests/*.test.mjs","check":"node --check dist/app.js && node --check dist/domain.js","start":"node server.mjs"},"devDependencies":{"vercel":"^64.2.0"}}

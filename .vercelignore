@@ -1,0 +1,7 @@
+node_modules
+tests
+scratch
+scan.cjs
+server.mjs
+*.test.mjs
+.git
