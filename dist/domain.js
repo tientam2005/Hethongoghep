@@ -39,7 +39,7 @@ export function productSeed() {
   const hPhuong = { smoke: 'Không', pet: 'Không', sleep: 'Trước 23h', clean: 'Gọn gàng', quiet: 'Yên tĩnh' };
 
   const users = [
-    { id: 'tien', name: 'Nguyễn Thị Tiến', email: 'tien.nguyen@gmail.com', gender: 'Nữ', phone: '0905123456', job: 'Sinh viên ĐH Ngoại ngữ - ĐHĐN', status: 'Đang hoạt động', role: 'user', habits: hTien },
+    { id: 'tien', name: 'Nguyễn Thị Tiến', email: 'tien.nguyen@gmail.com', gender: 'Nữ', phone: '0905123456', job: 'Sinh viên HTTT Quản lý - ĐH Kinh tế ĐHĐN (DUE)', bio: 'Sinh viên năm cuối ngành HTTT Quản lý (ĐH Kinh tế - ĐH Đà Nẵng). Tính tình gọn gàng, sạch sẽ, tôn trọng không gian chung.', status: 'Đang hoạt động', role: 'user', habits: hTien },
     { id: 'linh', name: 'Trần Khánh Linh', email: 'khanhlinh.tran@gmail.com', gender: 'Nữ', phone: '0914888999', job: 'Chuyên viên Marketing', status: 'Đang hoạt động', role: 'user', habits: hLinh },
     { id: 'mai', name: 'Lê Ngọc Mai', email: 'ngocmai.le@gmail.com', gender: 'Nữ', phone: '0935111222', job: 'Sinh viên Y Dược ĐH Kỹ thuật Y Dược', status: 'Đang hoạt động', role: 'user', habits: hMai },
     { id: 'an', name: 'Nguyễn Hoài An', email: 'hoaian.dev@gmail.com', gender: 'Nam', phone: '0987654321', job: 'Kỹ sư phần mềm (FPT Software)', status: 'Đang hoạt động', role: 'user', habits: hAn },
@@ -47,7 +47,7 @@ export function productSeed() {
     { id: 'trang', name: 'Vũ Thu Trang', email: 'thutrang.design@gmail.com', gender: 'Nữ', phone: '0912555666', job: 'Freelance UI/UX Designer', status: 'Đang hoạt động', role: 'user', habits: hTrang },
     { id: 'nam', name: 'Phạm Hoàng Nam', email: 'hoangnam.bank@gmail.com', gender: 'Nam', phone: '0978111999', job: 'Chuyên viên Ngân hàng Vietcombank', status: 'Đang hoạt động', role: 'user', habits: hNam },
     { id: 'phuong', name: 'Đỗ Minh Phương', email: 'minhphuong.due@gmail.com', gender: 'Nữ', phone: '0934777888', job: 'Sinh viên ĐH Kinh Tế - ĐHĐN', status: 'Đang hoạt động', role: 'user', habits: hPhuong },
-    { id: 'admin', name: 'Ban Quản Trị Ở Cùng', email: 'admin@ocung.vn', gender: '', phone: '0905000999', status: 'Đang hoạt động', role: 'admin', habits: {} }
+    { id: 'admin', name: 'Quản trị viên', email: 'admin@ocung.vn', gender: '', phone: '0905000999', status: 'Đang hoạt động', role: 'admin', habits: {} }
   ];
 
   const now = Date.now();
@@ -63,11 +63,11 @@ export function productSeed() {
   });
 
   const needs = [
-    need('n1', 'tien', 'seek', 'Tìm bạn nữ ở ghép gần ĐH Ngoại ngữ/Bách Khoa, khu vực Hải Châu', ['Hải Châu', 'Thanh Khê'], 2200000, {
+    need('n1', 'tien', 'seek', 'Nữ sinh viên tìm phòng ở ghép gần ĐH Kinh Tế / Ngoại ngữ, khu vực Hải Châu', ['Hải Châu', 'Thanh Khê'], 2200000, {
       images: ['https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=900&q=80'],
-      description: 'Mình là sinh viên năm cuối ĐH Ngoại ngữ, tính tình gọn gàng, sạch sẽ, không thức quá khuya, không hút thuốc. Cần tìm phòng hoặc bạn nữ có phòng sẵn khu vực Hải Châu - Thanh Khê để ở ghép, đi lại thuận tiện, có chỗ để xe máy an toàn.'
+      description: 'Mình là sinh viên năm cuối ngành HTTT Quản lý (ĐH Kinh tế - ĐH Đà Nẵng). Cần tìm phòng hoặc bạn nữ có phòng sẵn khu vực Hải Châu - Thanh Khê. Yêu cầu phòng có sẵn wifi tốc độ cao để học tập và làm đồ án, có điều hòa mát mẻ, đầy đủ nội thất (giường nệm, tủ áo quần, bàn học). Tính tình gọn gàng, sạch sẽ, không thức quá khuya, không hút thuốc, có chỗ để xe máy an toàn.'
     }),
-    need('n2', 'linh', 'host', 'Phòng studio ban công thoáng sáng, tìm 1 bạn nữ share tiền phòng', ['Hải Châu'], 1800000, {
+    need('n2', 'linh', 'host', 'Phòng studio ban công thoáng sáng 28 Nguyễn Văn Linh, tìm 1 bạn nữ share tiền', ['Hải Châu'], 1800000, {
       date: '2026-10-20',
       address: '28 Nguyễn Văn Linh, Phường Nam Dương, Hải Châu, Đà Nẵng',
       gender: 'Nữ',
@@ -77,9 +77,9 @@ export function productSeed() {
         'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=80',
         'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=900&q=80'
       ],
-      description: 'Phòng studio tầng 3 trong tòa nhà căn hộ mini, đầy đủ nội thất: điều hòa Inverter, tủ lạnh riêng, giường nệm cao su, máy giặt dùng chung tầng thượng. Vị trí ngay trung tâm, đi đâu cũng tiện. Cần tìm 1 bạn nữ văn phòng hoặc sinh viên nếp sống ngăn nắp.'
+      description: 'Phòng studio tầng 3 trong tòa nhà căn hộ mini đường Nguyễn Văn Linh. Đầy đủ tiện nghi: có sẵn wifi cáp quang riêng từng phòng, điều hòa Inverter, đầy đủ nội thất gỗ cao cấp (giường nệm, tủ quần áo, bàn làm việc), bình nóng lạnh, tủ lạnh riêng, máy giặt dùng chung trên sân thượng. Giờ giấc tự do bằng khóa vân tay. Cần tìm 1 bạn nữ văn phòng hoặc sinh viên nếp sống ngăn nắp, giữ vệ sinh chung.'
     }),
-    need('n3', 'mai', 'host', 'Căn hộ mini 2 phòng ngủ gần cầu Rồng, tìm 1 bạn nữ share phòng', ['Thanh Khê'], 2000000, {
+    need('n3', 'mai', 'host', 'Phòng trọ sinh viên giá rẻ đường Hà Huy Tập, tìm 1 bạn nữ share phòng', ['Thanh Khê'], 1200000, {
       date: '2026-10-25',
       address: '15 Hà Huy Tập, Phường Xuân Hà, Thanh Khê, Đà Nẵng',
       gender: 'Nữ',
@@ -88,9 +88,9 @@ export function productSeed() {
         'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=900&q=80',
         'https://images.unsplash.com/photo-1598928506311-c55ded91a20c?auto=format&fit=crop&w=900&q=80'
       ],
-      description: 'Căn hộ tầng 4 thoáng mát, có ban công phơi đồ ngắm thành phố. Đã trang bị đầy đủ bếp từ, nồi cơm, tủ lạnh, máy giặt. Bạn chỉ cần dọn vali vào ở ngay. Giờ giấc tự do bằng thẻ từ.'
+      description: 'Phòng trọ rộng 20m2 tầng 2 sạch sẽ, thoáng mát, vệ sinh khép kín. Phòng chưa có nội thất, bạn tự mang đồ dùng cá nhân vào ở. Có sẵn wifi internet, phòng quạt mát, có bình nóng lạnh và chỗ để xe máy an toàn tầng trệt. Giá rẻ phù hợp sinh viên tiết kiệm chi phí.'
     }),
-    need('n4', 'an', 'host', 'Phòng khép kín có ban công, gần biển Sơn Trà, tìm bạn nam/nữ', ['Sơn Trà'], 2400000, {
+    need('n4', 'an', 'host', 'Phòng khép kín có ban công 40 Ngô Quyền, gần biển Sơn Trà, tìm bạn nam/nữ', ['Sơn Trà'], 2400000, {
       address: '40 Ngô Quyền, Phường An Hải Bắc, Sơn Trà, Đà Nẵng',
       gender: 'Không yêu cầu',
       slots: 1,
@@ -99,67 +99,38 @@ export function productSeed() {
         'https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=900&q=80',
         'https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&w=900&q=80'
       ],
-      description: 'Phòng riêng 25m2 trong nhà nguyên căn 3 tầng, khu dân trí cao yên tĩnh chỉ cách biển 500m. Có sân thượng trồng cây và khu nướng BBQ. Mình làm IT nên tính tình vui vẻ, tôn trọng tự do cá nhân.'
+      description: 'Phòng riêng 25m2 trong nhà nguyên căn 3 tầng ngõ 40 Ngô Quyền, cách biển Sơn Trà 500m. Tình trạng: Nội thất cơ bản (đã có giường gỗ, tủ quần áo, bàn học), điều hòa mát, wifi 150Mbps, bình nóng lạnh. Tầng trệt có bếp chung và máy giặt. Khu dân trí cao, an ninh tốt, giờ giấc tự do.'
     }),
-    need('n5', 'mai', 'seek', 'Tìm chỗ ở gần trung tâm Hải Châu, ưu tiên yên tĩnh học tập', ['Hải Châu'], 2300000, {
-      images: ['https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=900&q=80'],
-      description: 'Cần tìm 1 phòng hoặc bạn nữ có phòng sẵn quanh khu vực trung tâm Hải Châu. Yêu cầu phòng sạch sẽ, an ninh tốt, không gian yên tĩnh để mình ôn thi và học bài.'
-    }),
-    need('n6', 'huy', 'host', 'Phòng cao cấp gần ĐH Bách Khoa & Sư Phạm, tìm 1 bạn nam ở ghép', ['Liên Chiểu'], 1400000, {
-      date: '2026-10-18',
-      address: '120 Tôn Đức Thắng, Phường Hòa Khánh Nam, Liên Chiểu, Đà Nẵng',
-      gender: 'Nam',
-      slots: 1,
-      images: [
-        'https://images.unsplash.com/photo-1540518614846-7ede433c4550?auto=format&fit=crop&w=900&q=80',
-        'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=900&q=80'
-      ],
-      description: 'Phòng khép kín sạch sẽ có gác lửng đúc kiên cố, gần chợ Hòa Khánh và ĐH Bách Khoa. Đã lắp sẵn điều hòa, wifi tốc độ cao. Cần tìm 1 bạn nam sinh viên hiền lành, chia sẻ tiền phòng.'
-    }),
-    need('n7', 'trang', 'host', 'Căn hộ view sông Hàn, tìm bạn nữ nếp sống lành mạnh ở chung', ['Hải Châu'], 2800000, {
-      date: '2026-10-22',
-      address: '56 Bạch Đằng, Phường Hải Châu 1, Hải Châu, Đà Nẵng',
-      gender: 'Nữ',
-      slots: 1,
-      images: [
-        'https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=900&q=80',
-        'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80'
-      ],
-      description: 'Căn hộ 2 phòng ngủ cao cấp mặt tiền đường Bạch Đằng, ngắm trọn cầu sông Hàn và cầu Rồng. Đầy đủ tiện nghi Smart TV, máy rửa bát, lò vi sóng. Tìm 1 bạn nữ hòa đồng, thích nuôi mèo càng tốt.'
-    }),
-    need('n8', 'nam', 'host', 'Nhà nguyên căn 3 tầng ngõ ô tô, tìm 1 bạn nam share phòng tầng 2', ['Hải Châu'], 1900000, {
+    need('n8', 'nam', 'host', 'Nhà nguyên căn 3 tầng ngõ ô tô, tìm 1 bạn share phòng tầng 2', ['Hải Châu'], 1900000, {
+      slots: 2,
+      gender: 'Không yêu cầu',
       date: '2026-10-25',
       address: '85 Phan Châu Trinh, Phường Phước Ninh, Hải Châu, Đà Nẵng',
-      gender: 'Nam',
-      slots: 1,
       images: [
-        'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=80',
-        'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=900&q=80'
+        'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=900&q=80',
+        'https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=900&q=80'
       ],
-      description: 'Nhà nguyên căn rộng rãi, tầng 1 để xe và bếp, tầng 2 phòng ngủ có ban công cây xanh. Vị trí an ninh, gần nhà hát Trưng Vương. Cần tìm 1 bạn nam đã đi làm nếp sống đứng đắn, sạch sẽ.'
+      description: 'Nhà nguyên căn 3 tầng ngõ ô tô đường Phan Châu Trinh, Hải Châu. Phòng tầng 2 rộng 28m2 có ban công cây xanh thoáng mát. Tiện nghi: đã lắp điều hòa mới, bình nóng lạnh Ariston, wifi cáp quang tốc độ cao, đầy đủ nội thất (giường gỗ, tủ lớn, bàn học). Tầng 1 để xe rộng rãi và bếp nấu, có máy giặt.'
     }),
-    need('n9', 'trang', 'host', 'Phòng khép kín gần ĐH Kinh Tế Đà Nẵng, tìm 1 bạn nữ ở cùng', ['Ngũ Hành Sơn'], 1600000, {
-      date: '2026-10-20',
-      address: '42 Ngũ Hành Sơn, Phường Bắc Mỹ An, Ngũ Hành Sơn, Đà Nẵng',
-      gender: 'Nữ',
-      slots: 1,
-      images: [
-        'https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=900&q=80',
-        'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=900&q=80'
-      ],
-      description: 'Phòng mới xây cách ĐH Kinh Tế chỉ 300m, đi bộ 5 phút. Phòng có cửa sổ lớn đón gió, WC riêng, nước nóng lạnh. Tìm bạn nữ sinh viên Kinh Tế hoặc Ngoại ngữ ghép phòng lâu dài.'
-    }),
-    need('n10', 'huy', 'seek', 'Tìm phòng hoặc bạn nam sinh viên ghép khu vực Liên Chiểu', ['Liên Chiểu', 'Cẩm Lệ'], 1500000, {
-      images: ['https://images.unsplash.com/photo-1540518614846-7ede433c4550?auto=format&fit=crop&w=900&q=80'],
-      description: 'Mình sinh viên năm 3 Bách Khoa, muốn tìm phòng hoặc bạn nam ghép khu vực Liên Chiểu, giá khoảng 1tr - 1tr5/người. Tính mình ít nói, không hút thuốc, không tụ tập nhậu nhẹt.'
-    }),
-    need('n11', 'trang', 'seek', 'Tìm bạn nữ thuê chung căn hộ 2PN khu vực Sơn Trà / Ngũ Hành Sơn', ['Sơn Trà', 'Ngũ Hành Sơn'], 3200000, {
+    need('n11', 'trang', 'seek', 'Tìm bạn thuê chung căn hộ 2PN khu vực Hải Châu / Sơn Trà', ['Hải Châu', 'Sơn Trà'], 2500000, {
       images: ['https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=900&q=80'],
-      description: 'Mình đang tìm bạn nữ cùng thuê căn hộ dịch vụ 2PN cao cấp gần biển Mỹ Khê hoặc An Thượng. Ngân sách mỗi người 3tr - 3tr5/tháng. Mình làm thiết kế đồ họa tại nhà nên cần không gian thoáng đãng, nhiều ánh sáng.'
+      description: 'Làm việc thiết kế tự do (Freelance UI/UX) nên cần tìm bạn nữ thuê chung căn hộ 2PN khu vực Hải Châu / Sơn Trà. Yêu cầu bắt buộc: đường truyền wifi internet tốc độ cao, ổn định, phòng có điều hòa, ban công nhiều ánh sáng tự nhiên và đầy đủ nội thất tiện nghi.'
     }),
-    need('n12', 'nam', 'seek', 'Tìm phòng ghép khu vực Cẩm Lệ hoặc Hải Châu, có chỗ để xe', ['Cẩm Lệ', 'Hải Châu'], 1800000, {
-      images: ['https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=80'],
-      description: 'Tìm chỗ ở khép kín hoặc bạn nam share phòng khu vực Cẩm Lệ (gần đường Cách Mạng Tháng 8) hoặc Nam Hải Châu. Yêu cầu an ninh tốt, cổng ngõ có khóa vân tay.'
+    need('n13', 'tien', 'host', 'Phòng studio ban công thoáng sáng gần Cầu Rồng, tìm 1 bạn nữ ở ghép', ['Hải Châu'], 1900000, {
+      status: STATUS.closed,
+      date: '2026-10-15',
+      address: '12 Bạch Đằng, Phường Hải Châu 1, Hải Châu, Đà Nẵng',
+      gender: 'Nữ',
+      slots: 0,
+      images: [
+        'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=900&q=80',
+        'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80'
+      ],
+      description: 'Phòng studio ban công thoáng mát mặt tiền Bạch Đằng. Đầy đủ nội thất cao cấp, điều hòa, bình nóng lạnh, wifi cáp quang tốc độ cao, máy giặt và bếp nấu ăn riêng. Đã ghép đủ thành viên và chuyển sang nhóm sinh hoạt chung.'
+    }),
+    need('n14', 'huy', 'seek', 'Tìm bạn nam ở ghép gần ĐH Bách Khoa, khu vực Sơn Trà', ['Sơn Trà'], 2400000, {
+      status: STATUS.closed,
+      description: 'Đã tìm được phòng và vào ở cùng nhóm tại nhà nguyên căn 40 Ngô Quyền.'
     })
   ];
 
@@ -195,22 +166,54 @@ export function productSeed() {
       ]
     },
     {
+      id: 'c3',
+      a: 'n4',
+      b: 'n1',
+      from: 'tien',
+      to: 'an',
+      status: STATUS.accepted,
+      at: now - 3600000 * 12,
+      expires: now + 6 * 86400000,
+      confirmed: [],
+      messages: [
+        { id: 'm20', user: 'tien', text: 'Chào anh An! Em đọc bài đăng phòng ở 40 Ngô Quyền thấy có ban công và gần biển rất thích. Phòng mình còn nhận người ở ghép không anh?', at: now - 3600000 * 12, read: true },
+        { id: 'm21', user: 'an', text: 'Chào Tiến! Nhà anh vẫn còn 1 chỗ ở ghép nhé. Phòng có điều hòa, ban công phơi đồ thoáng và bếp nấu ở tầng 1.', at: now - 3600000 * 10, read: true },
+        { id: 'm22', user: 'tien', text: 'Dạ chi phí tiền mạng và tiền điện nước chia thế nào vậy anh?', at: now - 3600000 * 6, read: true },
+        { id: 'm23', user: 'an', text: 'Mạng cáp quang FPT 80k/người, điện nước tính theo đồng hồ nhà nước chia đều theo đầu người thôi em, rất minh bạch.', at: now - 3600000 * 3, read: true },
+        { id: 'm24', user: 'tien', text: 'Dạ thế thì tốt quá, để cuối tuần này em sắp xếp qua xem phòng trực tiếp nha anh!', at: now - 3600000 * 1, read: true }
+      ]
+    },
+    {
       id: 'c4',
       a: 'n4',
-      b: 'n10',
+      b: 'n14',
       from: 'huy',
       to: 'an',
       status: STATUS.done,
       at: now - 86400000 * 30,
-      expires: now - 86400000 * 23,
-      confirmed: ['an', 'huy'],
-      group: 'g1',
+      expires: now + 30 * 86400000,
+      confirmed: ['huy', 'an'],
       messages: [
-        { id: 'm20', user: 'huy', text: 'Anh An ơi, phòng trên tầng 2 nhà mình còn trống không ạ?', at: now - 86400000 * 30, read: true },
-        { id: 'm21', user: 'an', text: 'Còn em nhé! Em ghé qua 40 Ngô Quyền xem phòng thực tế nha.', at: now - 86400000 * 30 + 1800000, read: true },
-        { id: 'm22', user: 'huy', text: 'Dạ phòng đẹp và thoáng quá, em chốt dọn vào ở cùng anh nhé!', at: now - 86400000 * 29, read: true },
-        { id: 'm23', user: 'an', text: 'Ok em, anh đã duyệt vào nhóm sinh hoạt chung của nhà rồi nhé.', at: now - 86400000 * 29 + 3600000, read: true }
+        { id: 'm10', user: 'huy', text: 'Chào anh An! Em là sinh viên Bách Khoa, em thấy bài đăng phòng 40 Ngô Quyền gần trường rất hợp tiêu chí sinh hoạt của em.', at: now - 86400000 * 30, read: true },
+        { id: 'm11', user: 'an', text: 'Chào Huy! Phòng tầng 2 thoáng mát lắm em, có ban công riêng và máy giặt chung. Em qua xem phòng được khi nào?', at: now - 86400000 * 30 + 3600000, read: true },
+        { id: 'm12', user: 'huy', text: 'Dạ chiều nay tầm 17h em ghé qua xem phòng luôn nhé anh.', at: now - 86400000 * 30 + 7200000, read: true },
+        { id: 'm13', user: 'an', text: 'Oke em, ngõ 40 Ngô Quyền dễ tìm lắm, tới nơi alo anh ra đón.', at: now - 86400000 * 30 + 10800000, read: true },
+        { id: 'm14', user: 'huy', text: 'Anh An ơi, tiền điện nước tháng 10 em vừa báo thanh toán trong mục Chi phí chung rồi nha anh!', at: now - 3600000 * 8, read: true },
+        { id: 'm15', user: 'an', text: 'Oke Huy, anh nhận đủ 210k rồi nhé. Cuối tuần này anh em cùng dọn dẹp ban công một chút nha.', at: now - 3600000 * 6, read: true },
+        { id: 'm16', user: 'huy', text: 'Dạ vâng anh, sáng Chủ Nhật em thi xong về phụ anh liền ạ.', at: now - 3600000 * 2, read: true }
       ]
+    },
+    {
+      id: 'c5',
+      a: 'n8',
+      b: 'n11',
+      from: 'trang',
+      to: 'nam',
+      status: STATUS.pending,
+      at: now - 3600000 * 2,
+      expires: now + 7 * 86400000,
+      confirmed: [],
+      messages: []
     }
   ];
 
@@ -223,7 +226,7 @@ export function productSeed() {
       created: now - 86400000 * 30,
       need: 'n4',
       members: [
-        { user: 'an', role: 'Trưởng nhóm', status: 'Đang tham gia', joined: now - 86400000 * 30 },
+        { user: 'an', role: 'Thành viên nhóm', status: 'Đang tham gia', joined: now - 86400000 * 30 },
         { user: 'huy', role: 'Thành viên', status: 'Đang tham gia', joined: now - 86400000 * 30 }
       ],
       rules: [
@@ -294,14 +297,104 @@ export function productSeed() {
           ]
         }
       ]
+    },
+    {
+      id: 'g2',
+      name: 'Căn hộ Studio 28 Nguyễn Văn Linh - Hải Châu',
+      address: '28 Nguyễn Văn Linh, Phường Nam Dương, Hải Châu, Đà Nẵng',
+      status: 'Đang hoạt động',
+      created: now - 86400000 * 20,
+      need: 'n2',
+      members: [
+        { user: 'tien', role: 'Thành viên nhóm', status: 'Đang tham gia', joined: now - 86400000 * 20 },
+        { user: 'linh', role: 'Thành viên', status: 'Đang tham gia', joined: now - 86400000 * 20 }
+      ],
+      rules: [
+        { id: 'gr1', creator: 'tien', title: 'Giờ giấc sinh hoạt & Khóa cổng', content: 'Khóa cổng vân tay tòa nhà tự do nhưng sau 23h đêm cần đi lại nhẹ nhàng, đóng then cài cửa phòng cẩn thận.', at: now - 86400000 * 18 },
+        { id: 'gr2', creator: 'linh', title: 'Vệ sinh bếp & Rác sinh hoạt', content: 'Khu vực bếp nấu xong lau dọn ngay; rác sinh hoạt phân loại và gom đổ trước 20h hàng ngày.', at: now - 86400000 * 17 },
+        { id: 'gr3', creator: 'tien', title: 'Tiết kiệm điện nước', content: 'Tắt điều hòa và quạt khi ra khỏi phòng trên 30 phút. Máy giặt gom giặt chung 2 ngày/lần để tiết kiệm điện nước.', at: now - 86400000 * 15 },
+        { id: 'gr4', creator: 'linh', title: 'Khách đến chơi phòng', content: 'Bạn bè đến học nhóm hoặc người nhà ghé chơi vui lòng báo trước trên nhóm ít nhất 1 buổi để cùng thoải mái.', at: now - 86400000 * 12 }
+      ],
+      announcements: [
+        { id: 'ga1', creator: 'tien', title: 'Thông báo đóng tiền phòng & điện nước tháng 11', content: 'Linh ơi, hóa đơn điện nước tháng này đã có, mình đã tạo khoản chi trong mục Chi phí chung rồi nhé!', at: now - 3600000 * 10 },
+        { id: 'ga2', creator: 'linh', title: 'Lịch bảo dưỡng điều hòa sáng thứ 7', content: 'Sáng thứ 7 tuần này thợ bên tòa nhà qua vệ sinh lưới lọc điều hòa, mọi người chú ý phòng nhé.', at: now - 86400000 * 2 }
+      ],
+      tasks: [
+        { id: 'gt1', creator: 'tien', title: 'Vệ sinh bếp và ban công phơi đồ', assignee: 'tien', date: '2026-11-08', status: 'Đang thực hiện', note: 'Lau kệ bếp, quét lá cây ban công', at: now - 86400000 },
+        { id: 'gt2', creator: 'tien', title: 'Mua nước rửa chén & túi rác sinh hoạt', assignee: 'linh', date: '2026-11-04', status: 'Hoàn thành', note: 'Đã mua ở Bách Hóa Xanh', at: now - 86400000 * 3 },
+        { id: 'gt3', creator: 'linh', title: 'Giặt rèm cửa sổ phòng ngủ', assignee: 'tien', date: '2026-11-10', status: 'Chưa thực hiện', note: 'Tháo giặt phơi nắng cuối tuần', at: now - 3600000 * 5 }
+      ],
+      expenses: [
+        {
+          id: 'ge1',
+          creator: 'tien',
+          title: 'Tiền thuê phòng tháng 11/2026',
+          total: 3800000,
+          date: '2026-11-01',
+          receiver: 'tien',
+          parts: [
+            {
+              user: 'linh',
+              amount: 1900000,
+              status: 'Đã thanh toán',
+              history: [
+                { at: now - 86400000 * 4, what: 'report', note: 'Linh đã chuyển khoản Vietcombank' },
+                { at: now - 86400000 * 3, what: 'receive', note: 'Tiến đã nhận đủ tiền' }
+              ]
+            },
+            { user: 'tien', amount: 1900000, status: 'Đã thanh toán' }
+          ]
+        },
+        {
+          id: 'ge2',
+          creator: 'linh',
+          title: 'Tiền điện nước tháng 10/2026',
+          total: 420000,
+          date: '2026-11-03',
+          receiver: 'linh',
+          parts: [
+            {
+              user: 'tien',
+              amount: 210000,
+              status: 'Đã báo thanh toán',
+              history: [
+                { at: now - 3600000 * 6, what: 'report', note: 'Chuyển khoản ngân hàng: Đã chuyển qua MoMo' }
+              ]
+            },
+            { user: 'linh', amount: 210000, status: 'Đã thanh toán' }
+          ]
+        },
+        {
+          id: 'ge3',
+          creator: 'tien',
+          title: 'Cước Internet cáp quang FPT tháng 11',
+          total: 220000,
+          date: '2026-11-05',
+          receiver: 'tien',
+          parts: [
+            {
+              user: 'linh',
+              amount: 110000,
+              status: 'Đã báo thanh toán',
+              history: [
+                { at: now - 3600000 * 2, what: 'report', note: 'Chuyển khoản ngân hàng: Linh đã chuyển cước Internet qua Vietcombank' }
+              ]
+            },
+            { user: 'tien', amount: 110000, status: 'Đã thanh toán' }
+          ]
+        }
+      ]
     }
   ];
 
   const notifications = [
-    { id: 'notice1', user: 'tien', text: 'Khánh Linh đã gửi yêu cầu kết nối với nhu cầu của bạn.', at: now - 3600000 * 5, read: false },
+    { id: 'notice1', user: 'tien', text: 'Trần Khánh Linh đã gửi yêu cầu kết nối với nhu cầu của bạn.', at: now - 3600000 * 5, read: false },
     { id: 'notice2', user: 'tien', text: 'Lê Ngọc Mai đã chấp nhận yêu cầu kết nối. Hãy mở tin nhắn để trao đổi chi tiết!', at: now - 86400000 * 2, read: true },
-    { id: 'notice3', user: 'tien', text: 'Khoản chi "Cước Internet cáp quang Viettel": Linh đã báo thanh toán 110.000đ.', at: now - 3600000 * 6, read: false },
-    { id: 'notice4', user: 'tien', text: 'Nhiệm vụ mới được phân công: "Tổng vệ sinh phòng tắm & ban công", hạn ngày 18/10.', at: now - 86400000, read: true }
+    { id: 'notice3', user: 'tien', text: 'Khoản chi "Tiền điện nước tháng 10": Bạn đã báo chuyển khoản 210.000đ, đang chờ Linh xác nhận.', at: now - 3600000 * 6, read: false },
+    { id: 'notice4', user: 'tien', text: 'Công việc mới được phân công: "Vệ sinh bếp và ban công phơi đồ", hạn ngày 08/11.', at: now - 86400000, read: true },
+    { id: 'notice7', user: 'tien', text: 'Khoản chi "Cước Internet cáp quang FPT tháng 11": Trần Khánh Linh đã báo chuyển khoản 110.000đ, đang chờ bạn xác nhận.', at: now - 3600000 * 2, read: false },
+    { id: 'notice5', user: 'an', text: 'Nguyễn Thị Tiến đã gửi tin nhắn trao đổi về phòng 40 Ngô Quyền.', at: now - 3600000 * 1, read: false },
+    { id: 'notice6', user: 'an', text: 'Đặng Quốc Huy đã chuyển tiền điện nước tháng 10.', at: now - 3600000 * 8, read: true }
   ];
 
   const reports = [
@@ -309,16 +402,29 @@ export function productSeed() {
       id: 'rep1',
       creator: 'phuong',
       type: 'need',
-      target: 'n4',
+      target: 'n8',
       reason: 'Thông tin sai lệch',
-      description: 'Hình ảnh thực tế khác so với hình ảnh phòng đăng tải, cần xác minh.',
+      description: 'Bài đăng cho thuê phòng tại Phan Châu Trinh cần xác thực lại giấy tờ chính chủ.',
       status: 'Chờ xử lý',
       at: now - 86400000
+    },
+    {
+      id: 'rep2',
+      creator: 'linh',
+      type: 'user',
+      target: 'nam',
+      reason: 'Dấu hiệu lừa đảo',
+      description: 'Nghi vấn tài khoản đăng tin ảo yêu cầu chuyển cọc giữ chỗ trước.',
+      conclusion: 'Đã liên hệ xác minh trực tiếp với chủ cơ sở, thông tin phòng trọ hợp lệ và không có hành vi lừa đảo.',
+      violation: false,
+      actionTaken: 'Không xử lý',
+      status: 'Đã xử lý',
+      at: now - 86400000 * 3
     }
   ];
 
   return {
-    schema: 3,
+    schema: 16,
     users,
     needs,
     connections,

@@ -33,7 +33,7 @@ Tất cả các tài khoản sử dụng mật khẩu chung: **`Demo@123`**
 ### 1. Tài khoản FULL dữ liệu (Xem trọn vẹn sản phẩm & chức năng quản lý)
 | Tên thành viên | Email | Vai trò & Dữ liệu có sẵn | Mục đích kiểm thử |
 | --- | --- | --- | --- |
-| **Nguyễn Hoài An** | `hoaian.dev@gmail.com` | **Trưởng nhóm** Nhà 40 Ngô Quyền, có bài đăng, có 4 nội quy, 3 công việc, 3 khoản chi phí chia tiền, tin nhắn với Huy | Test toàn diện chức năng **Nhóm ở ghép**: Quản lý nội quy, giao việc, tạo chi phí, chia tiền, xác nhận nhận tiền, chat |
+| **Nguyễn Hoài An** | `hoaian.dev@gmail.com` | **Thành viên nhóm** Nhà 40 Ngô Quyền, có bài đăng, có 4 nội quy, 3 công việc, 3 khoản chi phí chia tiền, tin nhắn với Huy | Test toàn diện chức năng **Nhóm ở ghép**: Quản lý nội quy, giao việc, tạo chi phí, chia tiền, xác nhận nhận tiền, chat |
 | **Đặng Quốc Huy** | `quochuy.dut@gmail.com` | **Thành viên nhóm** Nhà 40 Ngô Quyền, có nhiệm vụ được giao, có khoản chi cần đóng tiền, tin nhắn với An | Test vai trò **Thành viên**: Xem nội quy, hoàn thành công việc, bấm "Báo đã thanh toán", trò chuyện nội bộ |
 | **Nguyễn Thị Tiến** | `tien.nguyen@gmail.com` | Có bài đăng tìm phòng, có 1 yêu cầu kết nối chờ duyệt từ Linh, có cuộc trò chuyện chat trực tiếp với Mai | Test luồng **Kết nối & Nhắn tin**: Chấp nhận/từ chối kết nối, chat trao đổi trực tiếp, xác nhận ở cùng |
 

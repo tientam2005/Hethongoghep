@@ -14,9 +14,9 @@
 | UC5.6 / BR-04 | Tin nhắn văn bản, lịch sử, trạng thái gửi/đọc và thông báo. Kết nối hoàn tất vẫn nhắn; đã hủy chỉ xem lịch sử. |
 | UC6.1 / BR-10–12 | Thành viên ngang hàng, một nhóm tại một thời điểm; rời nhóm có xác nhận và kiểm tra khoản phải trả/đang nhận; lưu lịch sử, công việc chưa xong chuyển Chờ phân công; nhóm rỗng lưu trữ. |
 | UC6.2–6.3 | Xem/tạo nội quy và thông báo; chỉ người tạo sửa/xóa. |
-| UC6.4.1–6.4.4 | Tạo/sửa/xóa chi phí; tổng phân bổ = tổng tiền, nguyên dương, ngày không sau hiện tại, thành viên hiện tại; đã có thanh toán thì chỉ sửa tên/ghi chú, không xóa. |
+| UC6.4.1–6.4.4 / BR-11 | Tạo/sửa/xóa chi phí; giữ người tạo là người nhận tiền; tổng phân bổ = tổng tiền, nguyên dương, ngày không sau hiện tại, thành viên hiện tại; khóa sửa/xóa khi đã phát sinh thanh toán theo BR-11. |
 | UC6.4.5–6.4.6 | Người chịu chi báo thanh toán; người nhận xác nhận hoặc trả lại Chưa thanh toán; phần tự chịu hoàn tất; lịch sử thao tác. |
-| UC6.5 | Tạo/phân công công việc, ngày và ghi chú. Người tạo sửa thông tin; người được phân công chỉ sửa trạng thái nếu không phải người tạo. Chỉ người tạo xóa. |
+| UC6.5 | Tạo/phân công công việc, ngày và ghi chú. Người tạo sửa thông tin/xóa; chỉ người được phân công mới được cập nhật tiến độ công việc. |
 | UC7.1–7.2 | Admin xem tài khoản không hiển thị mật khẩu, khóa với lý do/xác nhận, mở khóa khôi phục trạng thái trước khóa và không tự kích hoạt. |
 | UC8.1–8.2 | Admin xem bài và ẩn với lý do, đóng nhu cầu/hủy kết nối chưa hoàn tất, giữ lịch sử/nhóm. |
 | UC9.1–9.2 | Báo cáo bài/tài khoản, chống báo cáo chờ trùng; admin kết luận có/không vi phạm, thực hiện ẩn/khóa trước khi lưu kết quả xử lý. |
@@ -25,4 +25,4 @@
 
 ## Giao diện
 
-Giao diện khách chưa đăng nhập giới thiệu quy trình và đường dẫn đăng ký/đăng nhập. Không công khai danh sách nhu cầu khi chưa đăng nhập, theo điều kiện tiên quyết UC4. Giao diện đã đăng nhập có điều hướng phù hợp; quản trị viên có không gian kiểm duyệt riêng. Không có vai trò trưởng nhóm, không có nút xác nhận thay đối tác.
+Giao diện khách chưa đăng nhập giới thiệu quy trình và đường dẫn đăng ký/đăng nhập. Không công khai danh sách nhu cầu khi chưa đăng nhập, theo điều kiện tiên quyết UC4. Giao diện đã đăng nhập có điều hướng phù hợp; quản trị viên có không gian kiểm duyệt riêng. Không có vai trò trưởng nhóm (mô hình thành viên ngang hàng), không có nhãn xác thực khi chưa có quy trình xác thực tương ứng, không có nút xác nhận thay đối tác.
