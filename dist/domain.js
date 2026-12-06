@@ -48,6 +48,7 @@ export function productSeed() {
     { id: 'trang', name: 'Vũ Thu Trang', email: 'thutrang.design@gmail.com', gender: 'Nữ', phone: '0912555666', job: 'Freelance UI/UX Designer', status: 'Đang hoạt động', role: 'user', habits: hTrang },
     { id: 'nam', name: 'Phạm Hoàng Nam', email: 'hoangnam.bank@gmail.com', gender: 'Nam', phone: '0978111999', job: 'Chuyên viên Ngân hàng Vietcombank', status: 'Đang hoạt động', role: 'user', habits: hNam },
     { id: 'phuong', name: 'Đỗ Minh Phương', email: 'minhphuong.due@gmail.com', gender: 'Nữ', phone: '0934777888', job: 'Sinh viên ĐH Kinh Tế - ĐHĐN', status: 'Đang hoạt động', role: 'user', habits: hPhuong },
+    { id: 'thao', name: 'Trần Phương Thảo', email: 'phuongthao.due@gmail.com', gender: 'Nữ', phone: '0905666777', job: 'Sinh viên ĐH Ngoại Ngữ - ĐHĐN', status: 'Đang hoạt động', role: 'user', habits: hTien },
     { id: 'admin', name: 'Quản trị viên', email: 'admin@ocung.vn', gender: '', phone: '0905000999', status: 'Đang hoạt động', role: 'admin', habits: {} }
   ];
 
@@ -91,9 +92,9 @@ export function productSeed() {
       ],
       description: 'Phòng trọ rộng 20m2 tầng 2 sạch sẽ, thoáng mát, vệ sinh khép kín. Phòng chưa có nội thất, bạn tự mang đồ dùng cá nhân vào ở. Có sẵn wifi internet, phòng quạt mát, có bình nóng lạnh và chỗ để xe máy an toàn tầng trệt. Giá rẻ phù hợp sinh viên tiết kiệm chi phí.'
     }),
-    need('n4', 'an', 'host', 'Phòng khép kín có ban công 40 Ngô Quyền, gần biển Sơn Trà, tìm bạn nam/nữ', ['Sơn Trà'], 2400000, {
+    need('n4', 'an', 'host', 'Phòng khép kín có ban công 40 Ngô Quyền, gần biển Sơn Trà, tìm bạn nam', ['Sơn Trà'], 2400000, {
       address: '40 Ngô Quyền, Phường An Hải Bắc, Sơn Trà, Đà Nẵng',
-      gender: 'Không yêu cầu',
+      gender: 'Nam',
       slots: 1,
       images: [
         'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80',
@@ -102,9 +103,9 @@ export function productSeed() {
       ],
       description: 'Phòng riêng 25m2 trong nhà nguyên căn 3 tầng ngõ 40 Ngô Quyền, cách biển Sơn Trà 500m. Tình trạng: Nội thất cơ bản (đã có giường gỗ, tủ quần áo, bàn học), điều hòa mát, wifi 150Mbps, bình nóng lạnh. Tầng trệt có bếp chung và máy giặt. Khu dân trí cao, an ninh tốt, giờ giấc tự do.'
     }),
-    need('n8', 'nam', 'host', 'Nhà nguyên căn 3 tầng ngõ ô tô, tìm 1 bạn share phòng tầng 2', ['Hải Châu'], 1900000, {
+    need('n8', 'nam', 'host', 'Nhà nguyên căn 3 tầng ngõ ô tô, tìm 1 bạn nam share phòng tầng 2', ['Hải Châu'], 1900000, {
       slots: 2,
-      gender: 'Không yêu cầu',
+      gender: 'Nam',
       date: '2026-10-25',
       address: '85 Phan Châu Trinh, Phường Phước Ninh, Hải Châu, Đà Nẵng',
       images: [
@@ -132,6 +133,17 @@ export function productSeed() {
     need('n14', 'huy', 'seek', 'Tìm bạn nam ở ghép gần ĐH Bách Khoa, khu vực Sơn Trà', ['Sơn Trà'], 2400000, {
       status: STATUS.closed,
       description: 'Đã tìm được phòng và vào ở cùng nhóm tại nhà nguyên căn 40 Ngô Quyền.'
+    }),
+    need('n15', 'thao', 'host', 'Phòng trọ thoáng mát gần ĐH Kinh Tế, tìm 1 bạn nữ ở ghép', ['Hải Châu'], 1800000, {
+      slots: 2,
+      gender: 'Nữ',
+      date: '2026-10-22',
+      address: '54 Ngũ Hành Sơn, Phường Mỹ An, Hải Châu, Đà Nẵng',
+      images: [
+        'https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=900&q=80',
+        'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=900&q=80'
+      ],
+      description: 'Phòng rộng 22m2 gần ĐH Kinh Tế, có sẵn điều hòa, wifi tốc độ cao, bình nóng lạnh và chỗ để xe an toàn. Tìm 1 bạn nữ sinh viên hoặc nhân viên văn phòng sống gọn gàng, yên tĩnh.'
     })
   ];
 
@@ -168,20 +180,18 @@ export function productSeed() {
     },
     {
       id: 'c3',
-      a: 'n4',
-      b: 'n1',
-      from: 'tien',
-      to: 'an',
+      a: 'n2',
+      b: 'n11',
+      from: 'trang',
+      to: 'linh',
       status: STATUS.accepted,
       at: now - 3600000 * 12,
       expires: now + 6 * 86400000,
       confirmed: [],
       messages: [
-        { id: 'm20', user: 'tien', text: 'Chào anh An! Em đọc bài đăng phòng ở 40 Ngô Quyền thấy có ban công và gần biển rất thích. Phòng mình còn nhận người ở ghép không anh?', at: now - 3600000 * 12, read: true },
-        { id: 'm21', user: 'an', text: 'Chào Tiến! Nhà anh vẫn còn 1 chỗ ở ghép nhé. Phòng có điều hòa, ban công phơi đồ thoáng và bếp nấu ở tầng 1.', at: now - 3600000 * 10, read: true },
-        { id: 'm22', user: 'tien', text: 'Dạ chi phí tiền mạng và tiền điện nước chia thế nào vậy anh?', at: now - 3600000 * 6, read: true },
-        { id: 'm23', user: 'an', text: 'Mạng cáp quang FPT 80k/người, điện nước tính theo đồng hồ nhà nước chia đều theo đầu người thôi em, rất minh bạch.', at: now - 3600000 * 3, read: true },
-        { id: 'm24', user: 'tien', text: 'Dạ thế thì tốt quá, để cuối tuần này em sắp xếp qua xem phòng trực tiếp nha anh!', at: now - 3600000 * 1, read: true }
+        { id: 'm20', user: 'trang', text: 'Chào Linh! Mình đọc bài đăng phòng studio ở 28 Nguyễn Văn Linh thấy rất thoáng và hợp tiêu chí sinh hoạt của mình.', at: now - 3600000 * 12, read: true },
+        { id: 'm21', user: 'linh', text: 'Chào Trang! Phòng vẫn còn 1 chỗ ở ghép nhé, có điều hòa, wifi riêng và giờ giấc tự do bằng khóa vân tay.', at: now - 3600000 * 10, read: true },
+        { id: 'm22', user: 'trang', text: 'Tuyệt quá, cuối tuần này mình sắp xếp qua xem phòng trực tiếp nha Linh!', at: now - 3600000 * 1, read: true }
       ]
     },
     {
@@ -206,10 +216,10 @@ export function productSeed() {
     },
     {
       id: 'c5',
-      a: 'n8',
+      a: 'n15',
       b: 'n11',
       from: 'trang',
-      to: 'nam',
+      to: 'thao',
       status: STATUS.pending,
       at: now - 3600000 * 2,
       expires: now + 7 * 86400000,
@@ -394,7 +404,7 @@ export function productSeed() {
     { id: 'notice3', user: 'tien', text: 'Khoản chi "Tiền điện nước tháng 10": Bạn đã báo chuyển khoản 210.000đ, đang chờ Linh xác nhận.', at: now - 3600000 * 6, read: false },
     { id: 'notice4', user: 'tien', text: 'Công việc mới được phân công: "Vệ sinh bếp và ban công phơi đồ", hạn ngày 08/11.', at: now - 86400000, read: true },
     { id: 'notice7', user: 'tien', text: 'Khoản chi "Cước Internet cáp quang FPT tháng 11": Trần Khánh Linh đã báo chuyển khoản 110.000đ, đang chờ bạn xác nhận.', at: now - 3600000 * 2, read: false },
-    { id: 'notice5', user: 'an', text: 'Nguyễn Thị Tiến đã gửi tin nhắn trao đổi về phòng 40 Ngô Quyền.', at: now - 3600000 * 1, read: false },
+    { id: 'notice5', user: 'linh', text: 'Vũ Thu Trang đã gửi tin nhắn trao đổi về phòng 28 Nguyễn Văn Linh.', at: now - 3600000 * 1, read: false },
     { id: 'notice6', user: 'an', text: 'Đặng Quốc Huy đã chuyển tiền điện nước tháng 10.', at: now - 3600000 * 8, read: true },
     { id: 'notice8', user: 'admin', text: 'Có báo cáo vi phạm mới từ Đỗ Minh Phương về bài đăng tại Phan Châu Trinh đang chờ xử lý.', at: now - 3600000 * 4, read: false }
   ];
@@ -426,7 +436,7 @@ export function productSeed() {
   ];
 
   return {
-    schema: 17,
+    schema: 18,
     users,
     needs,
     connections,
