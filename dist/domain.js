@@ -74,6 +74,7 @@ export function productSeed() {
       address: '28 Nguyễn Văn Linh, Phường Nam Dương, Hải Châu, Đà Nẵng',
       gender: 'Nữ',
       slots: 1,
+      group: 'g2',
       images: [
         'https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=900&q=80',
         'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=80',
@@ -151,14 +152,20 @@ export function productSeed() {
     {
       id: 'c1',
       a: 'n2',
-      b: 'n1',
+      b: 'n13',
       from: 'linh',
       to: 'tien',
-      status: STATUS.pending,
-      at: now - 3600000 * 5,
-      expires: now + 7 * 86400000,
-      confirmed: [],
-      messages: []
+      status: STATUS.done,
+      group: 'g2',
+      at: now - 86400000 * 14,
+      expires: now + 16 * 86400000,
+      confirmed: ['linh', 'tien'],
+      messages: [
+        { id: 'mc1_1', user: 'linh', text: 'Chào Tiến! Mình thấy hồ sơ của bạn rất hợp nếp sống, phòng studio 28 Nguyễn Văn Linh của mình đang cần 1 bạn nữ share phòng.', at: now - 86400000 * 14, read: true },
+        { id: 'mc1_2', user: 'tien', text: 'Chào Linh nha! Mình xem ảnh phòng thích lắm, cuối tuần mình ghé xem phòng rồi hai đứa trao đổi thêm nhé.', at: now - 86400000 * 14 + 1800000, read: true },
+        { id: 'mc1_3', user: 'linh', text: 'Oke Tiến, hai đứa thống nhất vào ở chung từ đầu tháng 11 nhé. Mình bấm xác nhận ở cùng luôn nha!', at: now - 86400000 * 12, read: true },
+        { id: 'mc1_4', user: 'tien', text: 'Mình cũng xác nhận rồi đó Linh! Có gì vào mục Nhóm ở ghép để cập nhật nội quy với chi phí chung nha.', at: now - 86400000 * 12 + 900000, read: true }
+      ]
     },
     {
       id: 'c2',
@@ -399,7 +406,7 @@ export function productSeed() {
   ];
 
   const notifications = [
-    { id: 'notice1', user: 'tien', text: 'Trần Khánh Linh đã gửi yêu cầu kết nối với nhu cầu của bạn.', at: now - 3600000 * 5, read: false },
+    { id: 'notice1', user: 'tien', text: 'Bạn và Trần Khánh Linh đã xác nhận ở cùng và tạo nhóm "Căn hộ Studio 28 Nguyễn Văn Linh - Hải Châu".', at: now - 86400000 * 12, read: true },
     { id: 'notice2', user: 'tien', text: 'Lê Ngọc Mai đã chấp nhận yêu cầu kết nối. Hãy mở tin nhắn để trao đổi chi tiết!', at: now - 86400000 * 2, read: true },
     { id: 'notice3', user: 'tien', text: 'Khoản chi "Tiền điện nước tháng 10": Bạn đã báo chuyển khoản 210.000đ, đang chờ Linh xác nhận.', at: now - 3600000 * 6, read: false },
     { id: 'notice4', user: 'tien', text: 'Công việc mới được phân công: "Vệ sinh bếp và ban công phơi đồ", hạn ngày 08/11.', at: now - 86400000, read: true },
@@ -436,7 +443,7 @@ export function productSeed() {
   ];
 
   return {
-    schema: 18,
+    schema: 19,
     users,
     needs,
     connections,
