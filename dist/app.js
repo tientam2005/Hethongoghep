@@ -1,7 +1,7 @@
 import * as D from './domain.js';
 const $=s=>document.querySelector(s), app=$('#app'), modal=$('#modal');
-const KEY='ocung.fe.v16', SESSION='ocung.session';
-let state;try{let raw=localStorage.getItem(KEY);const saved=JSON.parse(raw);if(!saved||(saved.schema||1)<16){state=D.seed(true);localStorage.setItem(KEY,JSON.stringify(state))}else{state=saved;(state.groups||[]).forEach(g=>{g.rules=g.rules||[];g.announcements=g.announcements||[];g.tasks=g.tasks||[];g.expenses=g.expenses||[]})}}catch{state=D.seed(true)}
+const KEY='ocung.fe.v17', SESSION='ocung.session';
+let state;try{let raw=localStorage.getItem(KEY);const saved=JSON.parse(raw);if(!saved||(saved.schema||1)<17){state=D.seed(true);localStorage.setItem(KEY,JSON.stringify(state))}else{state=saved;(state.groups||[]).forEach(g=>{g.rules=g.rules||[];g.announcements=g.announcements||[];g.tasks=g.tasks||[];g.expenses=g.expenses||[]})}}catch{state=D.seed(true)}
 let session;try{session=JSON.parse(sessionStorage.getItem(SESSION))}catch{session=null}
 let selectedNeed='', mode='all', connectionTab='received', groupTab='members', chatId='', filters={}, toastTimer, taskFilter='all', suggestKeyword='', chatKeyword='', showSuggestCriteria=false, homeShowAll=false;
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

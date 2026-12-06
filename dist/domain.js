@@ -395,7 +395,8 @@ export function productSeed() {
     { id: 'notice4', user: 'tien', text: 'Công việc mới được phân công: "Vệ sinh bếp và ban công phơi đồ", hạn ngày 08/11.', at: now - 86400000, read: true },
     { id: 'notice7', user: 'tien', text: 'Khoản chi "Cước Internet cáp quang FPT tháng 11": Trần Khánh Linh đã báo chuyển khoản 110.000đ, đang chờ bạn xác nhận.', at: now - 3600000 * 2, read: false },
     { id: 'notice5', user: 'an', text: 'Nguyễn Thị Tiến đã gửi tin nhắn trao đổi về phòng 40 Ngô Quyền.', at: now - 3600000 * 1, read: false },
-    { id: 'notice6', user: 'an', text: 'Đặng Quốc Huy đã chuyển tiền điện nước tháng 10.', at: now - 3600000 * 8, read: true }
+    { id: 'notice6', user: 'an', text: 'Đặng Quốc Huy đã chuyển tiền điện nước tháng 10.', at: now - 3600000 * 8, read: true },
+    { id: 'notice8', user: 'admin', text: 'Có báo cáo vi phạm mới từ Đỗ Minh Phương về bài đăng tại Phan Châu Trinh đang chờ xử lý.', at: now - 3600000 * 4, read: false }
   ];
 
   const reports = [
@@ -425,7 +426,7 @@ export function productSeed() {
   ];
 
   return {
-    schema: 16,
+    schema: 17,
     users,
     needs,
     connections,
